@@ -1,0 +1,191 @@
+{
+  "student": [
+    {
+      "name": "student",
+      "email": "stu12@stu.com",
+      "rollNumber": "12",
+      "className": "3-A",
+      "id": "Ip1cVI-0auE"
+    },
+    {
+      "name": "student2",
+      "email": "stu2@gmail.com",
+      "rollNumber": "12",
+      "className": "bca",
+      "id": "54mEYi71KQs"
+    },
+    {
+      "name": "ds",
+      "email": "da@da.com",
+      "rollNumber": "23",
+      "className": "btch",
+      "id": "5LtRf-Xoozo"
+    },
+    {
+      "name": "fuu",
+      "email": "fo1@gmail.com",
+      "rollNumber": "45",
+      "className": "bca",
+      "id": "dPXSJ7YlGCI"
+    }
+  ],
+  "teacher": [
+    {
+      "id": "1",
+      "name": "Amit Kumar",
+      "subject": "Mathematics",
+      "email": "amit@example.com"
+    }
+  ],
+  "classes": [
+    {
+      "id": "1",
+      "name": "10th",
+      "section": "A",
+      "students": 35
+    }
+  ],
+  "attendance": [
+    {
+      "present": 5,
+      "absent": 3,
+      "day": "monday",
+      "id": "C2RJO1EPSn0"
+    },
+    {
+      "present": 5,
+      "absent": 3,
+      "day": "tuesday",
+      "id": "db1d5iFdy-Y"
+    },
+    {
+      "present": 7,
+      "absent": 1,
+      "day": "wednesday",
+      "id": "lCWvuH_ZdpM"
+    },
+    {
+      "present": 6,
+      "absent": 2,
+      "day": "thursday",
+      "id": "n_VEoNON5dw"
+    }
+  ],
+  "fees": [],
+  "users": [
+    {
+      "name": "Dhirendra Pal",
+      "email": "teacher@teacher.teacher",
+      "password": "123456",
+      "role": "teacher",
+      "id": "o1Trl0Ss0vU"
+    },
+    {
+      "name": "jjjjj",
+      "email": "student@student.student",
+      "password": "123456",
+      "role": "student",
+      "id": "85LUb_r92Hc"
+    },
+    {
+      "name": "mm",
+      "email": "student@student.student",
+      "password": "123456",
+      "role": "student",
+      "id": "85LUb_r92Hc"
+    },
+    {
+      "name": "hh",
+      "email": "student@student.student",
+      "password": "123456",
+      "role": "student",
+      "id": "85LUb_r92Hc"
+    },
+    {
+      "name": "Ananya",
+      "email": "student@student.student",
+      "password": "123456",
+      "role": "student",
+      "id": "85LUb_r92Hc"
+    },
+    {
+      "name": "Ananya",
+      "email": "student@student.student",
+      "password": "123456",
+      "role": "student",
+      "id": "85LUb_r92Hc"
+    },
+    {
+      "name": "Ananya",
+      "email": "student@student.student",
+      "password": "123456",
+      "role": "student",
+      "id": "85LUb_r92Hc"
+    },
+    {
+      "name": "Ananya",
+      "email": "student@student.student",
+      "password": "123456",
+      "role": "student",
+      "id": "85LUb_r92Hc"
+    },
+    {
+      "name": "Ananya",
+      "email": "student@student.student",
+      "password": "123456",
+      "role": "student",
+      "id": "85LUb_r92Hc"
+    },
+    {
+      "name": "admin",
+      "email": "admin@admin.admin",
+      "password": "123456",
+      "role": "admin",
+      "id": "85LUb_r92Hc"
+    }
+  ],
+  "notices": [],
+  "TimeTable": [
+    {
+      "day": "monday",
+      "class": 12,
+      "id": "oVqgHCze4ag"
+    },
+    {
+      "day": "tuesday",
+      "class": 10,
+      "id": "dwXYjulH25s"
+    },
+    {
+      "day": "wednesday",
+      "class": 3,
+      "id": "2PcKnIzI2bI"
+    },
+    {
+      "day": "thurseday",
+      "class": 3,
+      "id": "Lb8ta5jem30"
+    },
+    {
+      "day": "friday",
+      "class": 30,
+      "id": "mRaxTGUaydU"
+    },
+    {
+      "day": "saturday",
+      "class": 1,
+      "id": "zEmpEJI40QA"
+    },
+    {
+      "day": "monday",
+      "class": 6,
+      "id": "BGBpFF4_eTE"
+    },
+    {
+      "day": "sanday",
+      "class": 8,
+      "id": "A13IQqNC9WQ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
